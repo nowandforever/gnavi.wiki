@@ -1,0 +1,1 @@
+# error reporting and display errors settings.  You will want to change 
